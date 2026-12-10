@@ -13,4 +13,5 @@ This repository contains the capstone demo notebook (`Wadi_Capstone_Demo-.ipynb`
 3. Run the cells in order and make sure any required Python libraries are installed.
 
 ## Notes
-- Add dataset details, setup steps, or key findings here as you update the project.
+-- SDAIA Academy: https://github.com/SDAIAAcademy
+      
